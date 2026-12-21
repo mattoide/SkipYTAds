@@ -31,11 +31,9 @@ Se compare **"App bloccata per proteggere il tuo dispositivo"**, spegni Play Pro
 
 2. Spegni **Analizza le app con Play Protect**.
 
-<p align="center"><img src="docs/playprotect_2.png" alt="Interruttore Play Protect" width="260"></p>
+<p align="center"><img src="docs/playprotect_it_2.png" alt="Interruttore Play Protect" width="260"></p>
 
 3. Installa l'APK, poi riaccendi l'interruttore.
-
-*(Gli screenshot sono in inglese: la voce si chiama "Scan apps with Play Protect".)*
 
 ### Privacy
 - Nessuna connessione a internet: l'app non ha il permesso `INTERNET`.
@@ -89,7 +87,7 @@ If you see **"App blocked to protect your device"**, turn Play Protect off while
 
 2. Turn off **Scan apps with Play Protect**.
 
-<p align="center"><img src="docs/playprotect_2.png" alt="Play Protect switch" width="260"></p>
+<p align="center"><img src="docs/playprotect_en_2.png" alt="Play Protect switch" width="260"></p>
 
 3. Install the APK, then turn the switch back on.
 
@@ -116,5 +114,72 @@ gradle assembleDebug
 
 The APK is written to `app/build/outputs/apk/debug/`.
 
+## Play Protect: other languages / altri idiomas
+
+<details><summary>Español</summary>
+
+Si aparece **«Aplicación bloqueada para proteger tu dispositivo»**, desactiva Play Protect mientras instalas:
+
+1. Abre **Play Store** → toca tu foto de perfil → **Play Protect** y pulsa el engranaje (arriba a la derecha).
+
+<p align="center"><img src="docs/playprotect_1.png" alt="Play Protect" width="260"></p>
+
+2. Desactiva **Analizar aplicaciones con Play Protect**.
+
+<p align="center"><img src="docs/playprotect_es_2.png" alt="Ajustes de Play Protect" width="260"></p>
+
+3. Instala el APK y vuelve a activar el interruptor.
+
+</details>
+
+<details><summary>Français</summary>
+
+Si vous voyez **« Application bloquée pour protéger votre appareil »**, désactivez Play Protect le temps de l'installation :
+
+1. Ouvrez **Play Store** → touchez votre photo de profil → **Play Protect**, puis l'engrenage (en haut à droite).
+
+<p align="center"><img src="docs/playprotect_1.png" alt="Play Protect" width="260"></p>
+
+2. Désactivez **Analyser les applications avec Play Protect**.
+
+<p align="center"><img src="docs/playprotect_en_2.png" alt="Play Protect settings" width="260"></p>
+
+3. Installez l'APK, puis réactivez l'interrupteur.
+
+*(Capture en anglais : l'option s'appelle « Scan apps with Play Protect ».)*
+
+</details>
+
+<details><summary>Deutsch</summary>
+
+Wenn **„App zum Schutz deines Geräts blockiert“** erscheint, schalte Play Protect für die Installation aus:
+
+1. Öffne den **Play Store** → tippe auf dein Profilbild → **Play Protect**, dann auf das Zahnrad (oben rechts).
+
+<p align="center"><img src="docs/playprotect_1.png" alt="Play Protect" width="260"></p>
+
+2. Deaktiviere **Apps mit Play Protect scannen**.
+
+<p align="center"><img src="docs/playprotect_de_2.png" alt="Play Protect-Einstellungen" width="260"></p>
+
+3. Installiere die APK und aktiviere den Schalter danach wieder.
+
+</details>
+
+<details><summary>Português</summary>
+
+Se aparecer **"App bloqueado para proteger seu dispositivo"**, desative o Play Protect durante a instalação:
+
+1. Abra a **Play Store** → toque na foto do perfil → **Play Protect** e depois na engrenagem (canto superior direito).
+
+<p align="center"><img src="docs/playprotect_1.png" alt="Play Protect" width="260"></p>
+
+2. Desative **Verificar apps com o Play Protect**.
+
+<p align="center"><img src="docs/playprotect_pt_2.png" alt="Configurações do Play Protect" width="260"></p>
+
+3. Instale o APK e reative o interruptor.
+
+</details>
 ## License
 [MIT](LICENSE)
