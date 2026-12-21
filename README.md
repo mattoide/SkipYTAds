@@ -21,6 +21,17 @@ Usa un servizio di accessibilità limitato al pacchetto `com.google.android.yout
 
 Se la voce è in grigio: Impostazioni → App → Skip Ads YT → ⋮ → *Consenti impostazioni limitate*, poi riprova.
 
+### Se Play Protect blocca l'installazione
+
+Se compare **"App bloccata per proteggere il tuo dispositivo"**, è normale: l'app non viene dal Play Store e usa il servizio di accessibilità.
+
+1. Tocca **Ok**.
+2. Apri Play Store -> foto profilo → **Play Protect** → ingranaggio in alto a destra.
+3. Disattiva **Analizza le app con Play Protect**.
+4. Installa di nuovo l'APK, poi riattiva Play Protect.
+
+In alternativa installa con [Obtainium](https://github.com/ImranR98/Obtainium), che legge le release di questo repository.
+
 ### Privacy
 - Nessuna connessione a internet: l'app non ha il permesso `INTERNET`.
 - Nessun dato raccolto, salvato o inviato.
@@ -62,6 +73,17 @@ It uses an accessibility service limited to the `com.google.android.youtube` pac
 4. Turn on **Skip Ads YT** and confirm.
 
 If it is greyed out: Settings → Apps → Skip Ads YT → ⋮ → *Allow restricted settings*, then try again.
+
+### If Play Protect blocks the install
+
+If you see **"App blocked to protect your device"**, that is expected: the app doesn't come from the Play Store and uses the accessibility service.
+
+1. Tap **OK**.
+2. Open Play Store -> profile picture → **Play Protect** → gear icon (top right).
+3. Turn off **Scan apps with Play Protect**.
+4. Install the APK again, then turn Play Protect back on.
+
+Alternatively, install with [Obtainium](https://github.com/ImranR98/Obtainium), which reads this repository's releases.
 
 ### Privacy
 - No internet access: the app does not request the `INTERNET` permission.
