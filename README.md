@@ -19,7 +19,11 @@ Usa un servizio di accessibilità limitato al pacchetto `com.google.android.yout
 3. Apri **Skip Ads YT** e tocca il pulsante per andare in Accessibilità.
 4. Attiva **Skip Ads YT** e conferma.
 
-Se la voce è in grigio: Impostazioni → App → Skip Ads YT → ⋮ → *Consenti impostazioni limitate*, poi riprova.
+Se la voce è in grigio o compare **"All'app è stato negato l'accesso"** (impostazione con restrizioni, normale per le app installate da fuori dal Play Store):
+
+1. Tocca **Chiudi**.
+2. Vai in Impostazioni → **App** → **Skip Ads YT** → **⋮** (in alto a destra) → **Consenti impostazioni con restrizioni**, e conferma con PIN o impronta.
+3. Torna in Accessibilità e attiva **Skip Ads YT**.
 
 ### Se Play Protect blocca l'installazione
 
@@ -75,7 +79,11 @@ It uses an accessibility service limited to the `com.google.android.youtube` pac
 3. Open **Skip Ads YT** and tap the button to go to Accessibility.
 4. Turn on **Skip Ads YT** and confirm.
 
-If it is greyed out: Settings → Apps → Skip Ads YT → ⋮ → *Allow restricted settings*, then try again.
+If the entry is greyed out or you see an "access denied" message (a restricted setting, normal for apps installed from outside the Play Store):
+
+1. Tap **Close**.
+2. Go to Settings → **Apps** → **Skip Ads YT** → **⋮** (top right) → **Allow restricted settings**, and confirm with your PIN or fingerprint.
+3. Go back to Accessibility and turn on **Skip Ads YT**.
 
 ### If Play Protect blocks the install
 
@@ -130,6 +138,10 @@ Si aparece **«Aplicación bloqueada para proteger tu dispositivo»**, desactiva
 
 3. Instala el APK y vuelve a activar el interruptor.
 
+---
+
+Si la opción aparece en gris o ves un aviso de acceso denegado (ajuste restringido, normal en apps instaladas fuera de Play Store): Ajustes → **Aplicaciones** → **Skip Ads YT** → **⋮** (arriba a la derecha) → **Permitir ajustes restringidos**, confirma con tu PIN o huella y activa **Skip Ads YT** en Accesibilidad.
+
 </details>
 
 <details><summary>Français</summary>
@@ -148,6 +160,10 @@ Si vous voyez **« Application bloquée pour protéger votre appareil »**, dés
 
 *(Capture en anglais : l'option s'appelle « Scan apps with Play Protect ».)*
 
+---
+
+Si l'option est grisée ou si un message d'accès refusé s'affiche (paramètre restreint, normal pour une app installée hors du Play Store) : Paramètres → **Applications** → **Skip Ads YT** → **⋮** (en haut à droite) → **Autoriser les paramètres restreints**, confirmez avec votre code ou empreinte, puis activez **Skip Ads YT** dans Accessibilité.
+
 </details>
 
 <details><summary>Deutsch</summary>
@@ -164,6 +180,10 @@ Wenn **„App zum Schutz deines Geräts blockiert“** erscheint, schalte Play P
 
 3. Installiere die APK und aktiviere den Schalter danach wieder.
 
+---
+
+Wenn der Eintrag ausgegraut ist oder eine Meldung "Zugriff verweigert" erscheint (eingeschränkte Einstellung, normal bei Apps außerhalb des Play Store): Einstellungen → **Apps** → **Skip Ads YT** → **⋮** (oben rechts) → **Eingeschränkte Einstellungen zulassen**, mit PIN oder Fingerabdruck bestätigen und dann **Skip Ads YT** in den Bedienungshilfen aktivieren.
+
 </details>
 
 <details><summary>Português</summary>
@@ -179,6 +199,10 @@ Se aparecer **"App bloqueado para proteger seu dispositivo"**, desative o Play P
 <p align="center"><img src="docs/playprotect_pt_2.png" alt="Configurações do Play Protect" width="260"></p>
 
 3. Instale o APK e reative o interruptor.
+
+---
+
+Se a opção estiver acinzentada ou aparecer um aviso de acesso negado (configuração restrita, normal em apps instalados fora da Play Store): Configurações → **Apps** → **Skip Ads YT** → **⋮** (canto superior direito) → **Permitir configurações restritas**, confirme com PIN ou digital e ative **Skip Ads YT** em Acessibilidade.
 
 </details>
 ## License
