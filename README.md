@@ -23,14 +23,19 @@ Se la voce è in grigio: Impostazioni → App → Skip Ads YT → ⋮ → *Conse
 
 ### Se Play Protect blocca l'installazione
 
-Se compare **"App bloccata per proteggere il tuo dispositivo"**, è normale: l'app non viene dal Play Store e usa il servizio di accessibilità.
+Se compare **"App bloccata per proteggere il tuo dispositivo"**, spegni Play Protect per il tempo dell'installazione:
 
-1. Tocca **Ok**.
-2. Apri Play Store → foto profilo → **Play Protect** → ingranaggio in alto a destra.
-3. Disattiva **Analizza le app con Play Protect**.
-4. Installa di nuovo l'APK, poi riattiva Play Protect.
+1. Apri **Play Store** → tocca la tua foto profilo → **Play Protect**, poi l'ingranaggio in alto a destra.
 
-In alternativa installa con [Obtainium](https://github.com/ImranR98/Obtainium), che legge le release di questo repository.
+<p align="center"><img src="docs/playprotect_1.png" alt="Play Protect" width="260"></p>
+
+2. Spegni **Analizza le app con Play Protect**.
+
+<p align="center"><img src="docs/playprotect_2.png" alt="Interruttore Play Protect" width="260"></p>
+
+3. Installa l'APK, poi riaccendi l'interruttore.
+
+*(Gli screenshot sono in inglese: la voce si chiama "Scan apps with Play Protect".)*
 
 ### Privacy
 - Nessuna connessione a internet: l'app non ha il permesso `INTERNET`.
@@ -76,14 +81,17 @@ If it is greyed out: Settings → Apps → Skip Ads YT → ⋮ → *Allow restri
 
 ### If Play Protect blocks the install
 
-If you see **"App blocked to protect your device"**, that is expected: the app doesn't come from the Play Store and uses the accessibility service.
+If you see **"App blocked to protect your device"**, turn Play Protect off while you install:
 
-1. Tap **OK**.
-2. Open Play Store → profile picture → **Play Protect** → gear icon (top right).
-3. Turn off **Scan apps with Play Protect**.
-4. Install the APK again, then turn Play Protect back on.
+1. Open **Play Store** → tap your profile picture → **Play Protect**, then the gear icon (top right).
 
-Alternatively, install with [Obtainium](https://github.com/ImranR98/Obtainium), which reads this repository's releases.
+<p align="center"><img src="docs/playprotect_1.png" alt="Play Protect" width="260"></p>
+
+2. Turn off **Scan apps with Play Protect**.
+
+<p align="center"><img src="docs/playprotect_2.png" alt="Play Protect switch" width="260"></p>
+
+3. Install the APK, then turn the switch back on.
 
 ### Privacy
 - No internet access: the app does not request the `INTERNET` permission.
