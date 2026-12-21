@@ -6,5 +6,5 @@
 <string name="btn_on">Configurações de acessibilidade</string>
 <string name="btn_off">Ativar em Acessibilidade</string>
 <string name="tut_title">Como ativar</string>
-<string name="tut_steps">1. Toque no botão acima.\n2. Encontre e toque em Skip Ads YT (pode estar em Apps baixados).\n3. Ative e confirme.\n\nSe estiver acinzentado: Configurações → Apps → Skip Ads YT → ⋮ (canto superior direito) → Permitir configurações restritas e tente de novo.</string>
+<string name="tut_steps">1. Toque no botão acima.\n2. Encontre e toque em Skip Ads YT (pode estar em Apps baixados).\n3. Ative e confirme.\n\nSe estiver acinzentado ou aparecer um aviso de acesso negado: toque em Fechar, depois Configurações → Apps → Skip Ads YT → ⋮ (canto superior direito) → Permitir configurações restritas, confirme e tente de novo.</string>
 </resources>

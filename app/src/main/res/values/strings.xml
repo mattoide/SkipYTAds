@@ -6,5 +6,5 @@
 <string name="btn_on">Accessibility settings</string>
 <string name="btn_off">Turn on in Accessibility</string>
 <string name="tut_title">How to turn it on</string>
-<string name="tut_steps">1. Tap the button above.\n2. Find and tap Skip Ads YT (it may be under Downloaded apps).\n3. Turn it on and confirm.\n\nIf it is greyed out: Settings → Apps → Skip Ads YT → ⋮ (top right) → Allow restricted settings, then try again.</string>
+<string name="tut_steps">1. Tap the button above.\n2. Find and tap Skip Ads YT (it may be under Downloaded apps).\n3. Turn it on and confirm.\n\nIf it is greyed out or you see an access denied message: tap Close, then Settings → Apps → Skip Ads YT → ⋮ (top right) → Allow restricted settings, confirm and try again.</string>
 </resources>

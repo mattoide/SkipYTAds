@@ -6,5 +6,5 @@
 <string name="btn_on">Bedienungshilfen-Einstellungen</string>
 <string name="btn_off">In Bedienungshilfen aktivieren</string>
 <string name="tut_title">So aktivierst du es</string>
-<string name="tut_steps">1. Tippe oben auf die Schaltfläche.\n2. Suche Skip Ads YT (evtl. unter Heruntergeladene Apps) und tippe darauf.\n3. Schalte es ein und bestätige.\n\nFalls es ausgegraut ist: Einstellungen → Apps → Skip Ads YT → ⋮ (oben rechts) → Eingeschränkte Einstellungen zulassen, dann erneut versuchen.</string>
+<string name="tut_steps">1. Tippe oben auf die Schaltfläche.\n2. Suche Skip Ads YT (evtl. unter Heruntergeladene Apps) und tippe darauf.\n3. Schalte es ein und bestätige.\n\nWenn er ausgegraut ist oder eine Meldung \"Zugriff verweigert\" erscheint: Schließen, dann Einstellungen → Apps → Skip Ads YT → ⋮ (oben rechts) → Eingeschränkte Einstellungen zulassen, bestätigen und erneut versuchen.</string>
 </resources>
