@@ -1,0 +1,10 @@
+<resources>
+<string name="desc">Appuie automatiquement sur Passer l\'annonce dans l\'application YouTube.</string>
+<string name="info">Passe automatiquement les annonces ignorables dans l\'application YouTube et coupe le son de celles qui ne le sont pas.</string>
+<string name="status_on">Actif</string>
+<string name="status_off">Inactif</string>
+<string name="btn_on">Paramètres d\'accessibilité</string>
+<string name="btn_off">Activer dans Accessibilité</string>
+<string name="tut_title">Comment l\'activer</string>
+<string name="tut_steps">1. Appuyez sur le bouton ci-dessus.\n2. Trouvez et touchez Skip Ads YT (parfois dans Applications téléchargées).\n3. Activez-le et confirmez.\n\nS\'il est grisé : Paramètres → Applications → Skip Ads YT → ⋮ (en haut à droite) → Autoriser les paramètres restreints, puis réessayez.</string>
+</resources>

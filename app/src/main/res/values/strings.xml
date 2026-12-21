@@ -1,1 +1,10 @@
-<resources><string name="desc">Preme automaticamente Salta annuncio nell\'app YouTube.</string></resources>
+<resources>
+<string name="desc">Automatically presses Skip ad in the YouTube app.</string>
+<string name="info">Automatically skips skippable ads in the YouTube app and mutes the ones that can\'t be skipped.</string>
+<string name="status_on">Active</string>
+<string name="status_off">Not active</string>
+<string name="btn_on">Accessibility settings</string>
+<string name="btn_off">Turn on in Accessibility</string>
+<string name="tut_title">How to turn it on</string>
+<string name="tut_steps">1. Tap the button above.\n2. Find and tap Skip Ads YT (it may be under Downloaded apps).\n3. Turn it on and confirm.\n\nIf it is greyed out: Settings → Apps → Skip Ads YT → ⋮ (top right) → Allow restricted settings, then try again.</string>
+</resources>

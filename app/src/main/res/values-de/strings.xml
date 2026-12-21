@@ -1,0 +1,10 @@
+<resources>
+<string name="desc">Tippt in der YouTube-App automatisch auf Werbung überspringen.</string>
+<string name="info">Überspringt überspringbare Werbung in der YouTube-App automatisch und schaltet nicht überspringbare stumm.</string>
+<string name="status_on">Aktiv</string>
+<string name="status_off">Nicht aktiv</string>
+<string name="btn_on">Bedienungshilfen-Einstellungen</string>
+<string name="btn_off">In Bedienungshilfen aktivieren</string>
+<string name="tut_title">So aktivierst du es</string>
+<string name="tut_steps">1. Tippe oben auf die Schaltfläche.\n2. Suche Skip Ads YT (evtl. unter Heruntergeladene Apps) und tippe darauf.\n3. Schalte es ein und bestätige.\n\nFalls es ausgegraut ist: Einstellungen → Apps → Skip Ads YT → ⋮ (oben rechts) → Eingeschränkte Einstellungen zulassen, dann erneut versuchen.</string>
+</resources>

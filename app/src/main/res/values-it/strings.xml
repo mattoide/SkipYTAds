@@ -1,0 +1,10 @@
+<resources>
+<string name="desc">Preme automaticamente Salta annuncio nell\'app YouTube.</string>
+<string name="info">Salta in automatico gli annunci saltabili nell\'app YouTube e silenzia quelli che non si possono saltare.</string>
+<string name="status_on">Attivo</string>
+<string name="status_off">Non attivo</string>
+<string name="btn_on">Impostazioni Accessibilità</string>
+<string name="btn_off">Attiva in Accessibilità</string>
+<string name="tut_title">Come attivarla</string>
+<string name="tut_steps">1. Tocca il pulsante qui sopra.\n2. Cerca e tocca Skip Ads YT (può stare in App scaricate).\n3. Attivala e conferma.\n\nSe è in grigio: Impostazioni → App → Skip Ads YT → ⋮ (in alto a destra) → Consenti impostazioni limitate, poi riprova.</string>
+</resources>
