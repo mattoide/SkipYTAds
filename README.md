@@ -26,7 +26,7 @@ Se la voce è in grigio: Impostazioni → App → Skip Ads YT → ⋮ → *Conse
 Se compare **"App bloccata per proteggere il tuo dispositivo"**, è normale: l'app non viene dal Play Store e usa il servizio di accessibilità.
 
 1. Tocca **Ok**.
-2. Apri Play Store -> foto profilo → **Play Protect** → ingranaggio in alto a destra.
+2. Apri Play Store → foto profilo → **Play Protect** → ingranaggio in alto a destra.
 3. Disattiva **Analizza le app con Play Protect**.
 4. Installa di nuovo l'APK, poi riattiva Play Protect.
 
@@ -79,7 +79,7 @@ If it is greyed out: Settings → Apps → Skip Ads YT → ⋮ → *Allow restri
 If you see **"App blocked to protect your device"**, that is expected: the app doesn't come from the Play Store and uses the accessibility service.
 
 1. Tap **OK**.
-2. Open Play Store -> profile picture → **Play Protect** → gear icon (top right).
+2. Open Play Store → profile picture → **Play Protect** → gear icon (top right).
 3. Turn off **Scan apps with Play Protect**.
 4. Install the APK again, then turn Play Protect back on.
 
