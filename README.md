@@ -1,9 +1,86 @@
 # SkipYTAds
 
-App Android (servizio di accessibilita) che preme automaticamente 'Salta annuncio' nell'app YouTube e silenzia gli annunci non saltabili.
+[Italiano](#italiano) · [English](#english)
 
-## Uso
-1. Compila con Gradle (assembleDebug) e installa l'APK.
-2. Impostazioni -> Accessibilita -> attiva 'Skip Ads YT'.
+---
 
-Nota: contro i Termini di servizio di YouTube e non pubblicabile sul Play Store.
+## Italiano
+
+App Android che salta in automatico gli annunci **saltabili** nell'app YouTube e **silenzia** quelli non saltabili. Non richiede root e non modifica YouTube.
+
+### Come funziona
+Usa un servizio di accessibilità limitato al pacchetto `com.google.android.youtube`. Quando compare il pulsante "Salta annuncio" lo preme; quando rileva un annuncio senza pulsante silenzia l'audio e lo riattiva alla fine.
+
+### Installazione
+1. Scarica `SkipYTAds-1.0.apk` dalla pagina [Releases](../../releases).
+2. Aprilo e consenti l'installazione da fonti sconosciute.
+3. Apri **Skip Ads YT** e tocca il pulsante per andare in Accessibilità.
+4. Attiva **Skip Ads YT** e conferma.
+
+Se la voce è in grigio: Impostazioni → App → Skip Ads YT → ⋮ → *Consenti impostazioni limitate*, poi riprova.
+
+### Privacy
+- Nessuna connessione a internet: l'app non ha il permesso `INTERNET`.
+- Nessun dato raccolto, salvato o inviato.
+- Il servizio di accessibilità legge lo schermo solo nell'app YouTube, per cercare il pulsante di salto e l'indicatore di annuncio.
+- Il codice è qui sotto: controllalo tu stesso.
+
+### Limiti
+- Gli annunci non saltabili non si possono saltare, solo silenziare.
+- Se YouTube cambia l'interfaccia, il riconoscimento può smettere di funzionare.
+- Android 7.0 o superiore. Non esiste una versione per iPhone.
+
+### Avvertenza
+Saltare o silenziare gli annunci va contro i Termini di servizio di YouTube. L'uso è a tua responsabilità. Il progetto non è affiliato a Google o YouTube. Per supportare i creator esiste YouTube Premium.
+
+### Compilare da sorgente
+Servono Android Studio (o JDK 17+ e Gradle) e l'SDK Android 35.
+
+```
+gradle assembleDebug
+```
+
+L'APK compare in `app/build/outputs/apk/debug/`.
+
+---
+
+## English
+
+Android app that automatically skips **skippable** ads in the YouTube app and **mutes** the ones that can't be skipped. No root needed, YouTube is not modified.
+
+### How it works
+It uses an accessibility service limited to the `com.google.android.youtube` package. When the "Skip ad" button appears it taps it; when it detects an ad without that button it mutes the audio and restores it afterwards.
+
+### Install
+1. Download `SkipYTAds-1.0.apk` from the [Releases](../../releases) page.
+2. Open it and allow installs from unknown sources.
+3. Open **Skip Ads YT** and tap the button to go to Accessibility.
+4. Turn on **Skip Ads YT** and confirm.
+
+If it is greyed out: Settings → Apps → Skip Ads YT → ⋮ → *Allow restricted settings*, then try again.
+
+### Privacy
+- No internet access: the app does not request the `INTERNET` permission.
+- No data is collected, stored or sent.
+- The accessibility service only reads the screen inside the YouTube app, to find the skip button and the ad indicator.
+- The source is right here: audit it yourself.
+
+### Limits
+- Non-skippable ads can only be muted, not skipped.
+- If YouTube changes its interface, detection may stop working.
+- Android 7.0+. There is no iPhone version.
+
+### Disclaimer
+Skipping or muting ads goes against YouTube's Terms of Service. Use it at your own risk. This project is not affiliated with Google or YouTube. YouTube Premium is the official way to support creators.
+
+### Build from source
+Requires Android Studio (or JDK 17+ and Gradle) and the Android 35 SDK.
+
+```
+gradle assembleDebug
+```
+
+The APK is written to `app/build/outputs/apk/debug/`.
+
+## License
+[MIT](LICENSE)
