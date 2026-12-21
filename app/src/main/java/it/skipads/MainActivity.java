@@ -79,6 +79,10 @@ public class MainActivity extends Activity {
         sv.setBackgroundColor(Color.parseColor("#121212"));
         sv.setFillViewport(true);
         sv.addView(l);
+        sv.setOnApplyWindowInsetsListener((v, ins) -> {
+            v.setPadding(0, ins.getSystemWindowInsetTop(), 0, ins.getSystemWindowInsetBottom());
+            return ins;
+        });
         setContentView(sv);
     }
 
@@ -123,3 +127,4 @@ public class MainActivity extends Activity {
         return s != null && s.contains(getPackageName() + "/" + SkipService.class.getName());
     }
 }
+

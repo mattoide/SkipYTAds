@@ -8,6 +8,8 @@
 
 App Android che salta in automatico gli annunci **saltabili** nell'app YouTube e **silenzia** quelli non saltabili. Non richiede root e non modifica YouTube.
 
+<p align="center"><img src="docs/screenshot_it.png" alt="Schermata di Skip Ads YT" width="300"></p>
+
 ### Come funziona
 Usa un servizio di accessibilità limitato al pacchetto `com.google.android.youtube`. Quando compare il pulsante "Salta annuncio" lo preme; quando rileva un annuncio senza pulsante silenzia l'audio e lo riattiva alla fine.
 
@@ -47,6 +49,8 @@ L'APK compare in `app/build/outputs/apk/debug/`.
 ## English
 
 Android app that automatically skips **skippable** ads in the YouTube app and **mutes** the ones that can't be skipped. No root needed, YouTube is not modified.
+
+<p align="center"><img src="docs/screenshot_en.png" alt="Skip Ads YT screenshot" width="300"></p>
 
 ### How it works
 It uses an accessibility service limited to the `com.google.android.youtube` package. When the "Skip ad" button appears it taps it; when it detects an ad without that button it mutes the audio and restores it afterwards.
